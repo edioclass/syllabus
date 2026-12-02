@@ -40,7 +40,10 @@ term: sem-1
 ## UNIT–IV: Integral Calculus
 
 - Reduction formulae
-- Application of integrals to rectification Quadrature Volume of revolution
+- Application of integrals to
+  - rectification
+  - Quadrature
+  - Volume of revolution
 - Differentiation under integral sign. [12Hrs]
 
 ## UNIT–V: Ordinary Differential Equation
@@ -79,11 +82,37 @@ term: sem-1
 
 ## UNIT I:SEMICONDUCTORS [09 Hrs]
 
-- Classification of solids on the basis of conductivity, Formation of Energy bands in solids and their diagrams (Energy level approach), Types of electronic materials: Conductors, Semiconductors, and Insulators on the basis of energy band theory, Concept of Fermi Level, Intrinsic semiconductor, Carrier concentration, Doped or extrinsic semiconductor: n and p-type semiconductors, Fermi level in Intrinsic and Extrinsic semiconductors, Dependence of Fermi level on impurity concentration and temperature, Law of mass action, Charge neutrality condition, Carrier transport: Drift, Diffusion and Total current.
+- Classification of solids on the basis of conductivity
+- Formation of Energy bands in solids and their diagrams (Energy level approach)
+- Types of electronic materials on the basis of energy band theory
+  - Conductors
+  - Semiconductors
+  - Insulators
+- Concept of Fermi Level
+- Intrinsic semiconductor
+- Carrier concentration
+- Doped or extrinsic semiconductor: n and p-type semiconductors
+- Fermi level in Intrinsic and Extrinsic semiconductors
+- Dependence of Fermi level on impurity concentration and temperature
+- Law of mass action
+- Charge neutrality condition
+- Carrier transport
+  - Drift
+  - Diffusion
+  - Total current.
 
 ## UNITII:SEMICONDUCTOR DIODE [09Hrs]
 
-- p-n Junction diode, Formation of p-n Junction, Depletion region, Potential barrier and its calculation, Energyband structure of p-n junction diode at equilibrium, Forward and Reverse biasing with energy band diagram, Voltage-Ampere Characteristic of p-n junction diode. Light Emitting Diode, Solar cell, Photo diode and characteristics.
+- p-n Junction diode
+- Formation of p-n Junction
+- Depletion region
+- Potential barrier and its calculation
+- Energyband structure of p-n junction diode at equilibrium
+- Forward and Reverse biasing with energy band diagram
+- Voltage-Ampere Characteristic of p-n junction diode.
+- Light Emitting Diode
+- Solar cell
+- Photo diode and characteristics.
 
 ## UNITIII:WAVE OPTICS [09Hrs]
 
@@ -98,7 +127,22 @@ term: sem-1
 
 ## UNIT IV: LASERS AND FIBRE OPTICS [09 Hrs]
 
-- Einstein’s theory of matter-radiation interaction and A and B coefficients, Amplification of light by population inversion in optical resonator, Different types of lasers: Solid-state laser (Nd:YAG laser), Gas laser (CO2 laser), Semiconductor Laser. Properties of laser beam & its applications. Fibre Optics: Introduction, Total internal reflection, Propagation of light through optical fibre, Acceptance angle and acceptance cone, Numerical aperture, Types of optical fibre on the basis of Modes of propagation & Index profile, V-number, Fibre Losses (attenuation) and Dispersion, Advantages & Applications.
+- Einstein’s theory of matter-radiation interaction and A and B coefficients
+- Amplification of light by population inversion in optical resonator
+- Different types of lasers
+  - Solid-state laser (Nd:YAG laser)
+  - Gas laser (CO2 laser)
+  - Semiconductor Laser.
+- Properties of laser beam & its applications.
+- Fibre Optics: Introduction
+- Total internal reflection
+- Propagation of light through optical fibre
+- Acceptance angle and acceptance cone
+- Numerical aperture
+- Types of optical fibre on the basis of Modes of propagation & Index profile
+- V-number
+- Fibre Losses (attenuation) and Dispersion
+- Advantages & Applications.
 
 ## UNITV: DILECTRICS AND ELECTRON BALLISTICS [09 Hrs]
 
@@ -109,13 +153,13 @@ term: sem-1
   - Relation withpolarization
   - Gauss's law in dielectrics
   - Dielectric susceptibility
-  - Displacement vector D
-  - E
-  - andP vectors
+  - Displacement vector D, E, and P vectors
   - Polar and nonpolar dielectrics
   - Different types of polarization
   - Temperature andfrequency dependence of total polarization.
-- Electron ballistics: Motion of charged particles in transverse electric and magnetic field, Aston and Bainbridge mass spectrograph.
+- Electron ballistics
+  - Motion of charged particles in transverse electric and magnetic field
+  - Aston and Bainbridge mass spectrograph.
 
 ### Textbooks
 - Engineering Physics — P. N. Avadhanulu — G. — Kshirsagar — & — M. — Latest — S. Chand Publications
@@ -157,25 +201,95 @@ term: sem-1
 
 ## UNIT I:FORCES AND FORCE SYSTEM; EQUILIBRIUM [09 Hrs]
 
-- Idealisation of bodies, Rigid body, Force, Concept of resultant of several forces, Composition of forces (Polygon Law), Resolution of forces into components, Resultant of forces, Equilibrium of Concurrent forces in a plane, Moment of force, Varignon’s theorem, Constraint, Action and reaction, Types of support and support reaction, Free body diagrams, Parallel forces in a plane.
+- Idealisation of bodies
+- Rigid body
+- Force
+- Concept of resultant of several forces
+- Composition of forces (Polygon Law)
+- Resolution of forces into components
+- Resultant of forces
+- Equilibrium of Concurrent forces in a plane
+- Moment of force
+- Varignon’s theorem
+- Constraint
+- Action and reaction
+- Types of support and support reaction
+- Free body diagrams
+- Parallel forces in a plane.
 
 ## UNITII:FRICTION [09Hrs]
 
-- (a) Introduction, Types of friction, limiting friction, Laws of friction, Static and dynamic friction, Angle of friction, Angle of repose, Cone of friction, Friction on body, Wedge friction, Belt and rope friction, Ladder friction, Belt drives, Ratio of tensions, Simple screw jack.
+- (a) Introduction
+- Types of friction
+- limiting friction
+- Laws of friction
+- Static and dynamic friction
+- Angle of friction
+- Angle of repose
+- Cone of friction
+- Friction on body
+- Wedge friction
+- Belt and rope friction
+- Ladder friction
+- Belt drives
+- Ratio of tensions
+- Simple screw jack.
 - (b) Principle of virtual work.
 
 ## UNITIII: MOMENT OF INERTIA [09Hrs]
 
-- Introduction, Centre of gravity, Centre of mass, Moment of Inertia, Plate,Cylinder, Cone, Sphere.Centroid of one dimensional and twodimensional body, Centroid of composite sections. Moment of inertia of rectangular plane, Polar moment of inertia, radius of gyration of area, Theorems of moment of inertia, Product of inertia of plane section, Displacement of axes, Rotation of axes, Principal axes, Principle of moment of Inertia.
+- Introduction
+- Centre of gravity
+- Centre of mass
+- Moment of Inertia
+- Plate
+- Cylinder
+- Cone
+- Sphere.Centroid of one dimensional and twodimensional body
+- Centroid of composite sections.
+- Moment of inertia of rectangular plane
+- Polar moment of inertia
+- radius of gyration of area
+- Theorems of moment of inertia
+- Product of inertia of plane section
+- Displacement of axes
+- Rotation of axes
+- Principal axes
+- Principle of moment of Inertia.
 
 ## UNIT IV: KINETICS AND KINEMATICS [09Hrs]
 
 - Rectilinear motion of Particle
-- Displacement, Velocity, Acceleration, D’Alembert’s principle, Work and energy principle, Principle of conservation of energy, Power, Impulse and Momentum principle.
+- Displacement
+- Velocity
+- Acceleration
+- D’Alembert’s principle
+- Work and energy principle
+- Principle of conservation of energy
+- Power
+- Impulse and Momentum principle.
 
 ## UNITV: FLUID PROPERTIES [09 Hrs]
 
-- Introduction, Mass density, Weight density, Specific volume, Specific gravity, Viscosity, Ideal, Real, Newtonian and Non-Newtonian fluids, Compressibility and bulk modulus, Surface tension, capillarity, Vapour pressure, Pressure in fluid, Pascal’s law, Hydrostatic law, Manometry, Hydrostatic force on submerged plane and curved surface, Buoyancy and floatation
+- Introduction
+- Mass density
+- Weight density
+- Specific volume
+- Specific gravity
+- Viscosity
+- Ideal
+- Real
+- Newtonian and Non-Newtonian fluids
+- Compressibility and bulk modulus
+- Surface tension
+- capillarity
+- Vapour pressure
+- Pressure in fluid
+- Pascal’s law
+- Hydrostatic law
+- Manometry
+- Hydrostatic force on submerged plane and curved surface
+- Buoyancy and floatation
 
 ### Textbooks
 - University Physics — Hugh A. Freedman — D. — Young — Roger — Latest — Pearson Education Limited
@@ -209,7 +323,18 @@ term: sem-1
 
 ## Unit I: DC Circuits: [09 Hrs]
 
-- Active, passive, unilateral, bilateral, linear, nonlinear, lumped and distributed networks, classification of voltage & current sources (Ideal, Practical, independent & dependent type), Kirchhoff’s Laws, mesh and nodal analysis, Superposition Theorem, Thevenins Theorem. (Only Independent Sources)
+- Active
+- passive
+- unilateral
+- bilateral
+- linear
+- nonlinear
+- lumped and distributed networks
+- classification of voltage & current sources (Ideal, Practical, independent & dependent type)
+- Kirchhoff’s Laws
+- mesh and nodal analysis
+- Superposition Theorem
+- Thevenins Theorem. (Only Independent Sources)
 
 ## Unit II: Single phase AC circuit: [09 Hrs]
 
@@ -232,7 +357,10 @@ term: sem-1
 
 ## Unit III: Three Phase AC circuits: [09 Hrs]
 
-- Introduction, phase sequence, balanced supply voltage and balanced load, connection of
+- Introduction
+- phase sequence
+- balanced supply voltage and balanced load
+- connection of
 - Three-phase Windings (delta and star connection)
   - line and phase quantities
   - phasor diagrams
@@ -240,11 +368,27 @@ term: sem-1
 
 ## Unit IV: Magnetic Circuits: [09 Hrs]
 
-- Introduction, magneto-motive force (MMF), magnetic field strength, magnetic flux, reluctance, comparison of the electric and magnetic circuits. Solution of series and series – parallel, magnetic circuits (only for constant permeability materials) leakage flux and fringing.
+- Introduction
+- magneto-motive force (MMF)
+- magnetic field strength
+- magnetic flux
+- reluctance
+- comparison of the electric and magnetic circuits.
+- Solution of series and series – parallel
+- magnetic circuits (only for constant permeability materials) leakage flux and fringing.
 
 ## Unit V: Single phase Transformers: [09 Hrs]
 
-- Introduction, principles of operation, Construction, EMF equation, classification of transformers, ideal transformer and practical transformer, phasor diagram at no load, Nameplate rating. Losses and Efficiency, Condition for Maximum Efficiency.
+- Introduction
+- principles of operation
+- Construction
+- EMF equation
+- classification of transformers
+- ideal transformer and practical transformer
+- phasor diagram at no load
+- Nameplate rating.
+- Losses and Efficiency
+- Condition for Maximum Efficiency.
 
 ### Textbooks
 - Basic Electrical Engineering D P Kothari & I J Nagrath, Mc Graw Hills, Fourth Edition.
@@ -310,7 +454,8 @@ term: sem-1
   - Purposes
   - Measures for Effective Listening
   - Barriers.
-- 3.3 Note-Making and Note-Taking, Information-Transfer
+- 3.3 Note-Making and Note-Taking
+- Information-Transfer
 
 ## Unit 4: Speaking Skills for Professional Contexts. (6 Hours)
 
@@ -320,7 +465,8 @@ term: sem-1
   - Designing
   - Making the Speech/Presentation
   - Do’s and Don’ts
-- 4.3JobInterviews: Preparations, Ethics.
+- 4.3JobInterviews: Preparations
+- Ethics.
 
 ## Unit 5: Professional Writing Skills (6 Hours)
 
@@ -332,8 +478,10 @@ term: sem-1
   - Complaints
   - Reminders
 - 5.2 Applications for Job
-- Resume, CV.
-- 5.3Technical Report Writing: Characteristics, Components and their importance
+- Resume
+- CV.
+- 5.3Technical Report Writing: Characteristics
+- Components and their importance
 
 ### Reference Books
 - Business Correspondence and Report Writing — R C Sharma & Krishna Mohan — Tata McGraw Hill New Delhi
@@ -371,11 +519,30 @@ term: sem-1
 
 ## UNIT I: INTRODUCTION (8Hours)
 
-- Introduction to IKS & Its importance, Introduction & importance of IKS, Various IKS Systems, Shastra – Foundational Literature of Bharatvarsha, What is Shastra?, Importance of Shashtra, Classification of Shashtra – Vaidic&Avaidic (with examples of important Literature), Bhartiya Education System and its philosophy, History of BES from Ancient to Modern, Domains of Education: Gurukul, Pathshala, Vidyalay, Vishvavidyalay.
+- Introduction to IKS & Its importance
+- Introduction & importance of IKS
+- Various IKS Systems
+- Shastra – Foundational Literature of Bharatvarsha
+- What is Shastra?
+- Importance of Shashtra
+- Classification of Shashtra – Vaidic&Avaidic (with examples of important Literature)
+- Bhartiya Education System and its philosophy
+- History of BES from Ancient to Modern
+- Domains of Education
+  - Gurukul
+  - Pathshala
+  - Vidyalay
+  - Vishvavidyalay.
 
 ## UNITII:FOUNDATIONAL CONCEPTS FOR SCIENCE AND TECHNOLOGY (7Hours)
 
-- Linguistics, Introduction to Indian Mathematics, Indian Mathematicians and their Contributions, Number systems in India - Historical evidence, and Units of Measurement, Measurements for time, distance, and weight Knowledge: Framework and Classification.
+- Linguistics
+- Introduction to Indian Mathematics
+- Indian Mathematicians and their Contributions
+- Number systems in India - Historical evidence
+- Units of Measurement
+- Measurements for time, distance, and weight
+- Knowledge: Framework and Classification.
 
 ## UNITIII: Science, Engineering and Technology in IKS` (7Hours)
 
@@ -414,67 +581,83 @@ term: sem-1
 ## List of Experiments: (Each student is required to perform a minimum of 15 experiments.)
 
 - 1. Disassembly of computer and identify the front and rear panel ports and connectors on a PC cabinet Open the cabinet and identify various motherboards components, connector’s slots, ports (USB, VGA, DVI, and HDMI), cables and Connectors.
-  - ● Identify Motherboard Components and connections. CPU (Processor) RAM (Memory) Hard Drive Connections Mechanical vs. Solid State Drives ROM Drives Graphic Cards, Sound Cards, Install & configure add-on cards
-  - ● Check various front panel connections on motherboard (power switch, reset switch and HDD Led).
-  - ● Check power and reset switch connection. Replace faulty power switch from cabinet and assemble a new one.
-  - ● Check DDR3 and DDR4 RAM’s FSB. Insert it on memory slot. Test and understand various beep sounds in case of trouble.
-  - ● Find the CMOS/ROM BIOS chip on mother board
-  - ● Install a Hard Drive. Identify and check data and power cable and SATA and SACH ports in motherboards
+  - Identify Motherboard Components and connections. CPU (Processor) RAM (Memory) Hard Drive Connections Mechanical vs. Solid State Drives ROM Drives Graphic Cards, Sound Cards, Install & configure add-on cards
+  - Check various front panel connections on motherboard (power switch, reset switch and HDD Led).
+  - Check power and reset switch connection. Replace faulty power switch from cabinet and assemble a new one.
+  - Check DDR3 and DDR4 RAM’s FSB. Insert it on memory slot. Test and understand various beep sounds in case of trouble.
+  - Find the CMOS/ROM BIOS chip on mother board
+  - Install a Hard Drive. Identify and check data and power cable and SATA and SACH ports in motherboards
 - 2. Motherboard Installation - Removing the Motherboard carefully and Install it again.
-  - ● Removing the Processor, Installing the Processor. Understand and identify various different processor sockets
-  - ● Find the CMOS Battery. Test it with multimeter. Replace it.
-  - ● Boot the PC through a BOOTABLE DVD of OS.
-  - ● Partition the disk, Format the drive.
+  - Removing the Processor, Installing the Processor. Understand and identify various different processor sockets
+  - Find the CMOS Battery. Test it with multimeter. Replace it.
+  - Boot the PC through a BOOTABLE DVD of OS.
+  - Partition the disk, Format the drive.
 - 3. Install Windows windows 11/Ubuntu/Mint/Fedora or other
-  - ● Practice keyboard shortcuts of mouse activities.
-  - ● How to Backup/Restore your Windows partition with the bootable image
-  - ● Open windows explorer and find different drives, files and folders, their size and other properties.
-  - ● Use Power shell commands Open Device Manager, find various devices and install appropriate driver software (audio, video, chipset, LAN, WLAN, printer and monitor). Use & practice WMIC console.
-- 4. Basic OS operations - MOUSE OPERATIONS, Utilities and Accessories, Installation, and configuration of OS
-- 5. Experimenting with internal and external DOS Commands - INTERNAL COMMANDS: SET, PATH, DIR, MD, CD, CD..,BREAK EXTERNAL COMMANDS: ATTRIB,TREE,CHKDSK,APPEND
+  - Practice keyboard shortcuts of mouse activities.
+  - How to Backup/Restore your Windows partition with the bootable image
+  - Open windows explorer and find different drives, files and folders, their size and other properties.
+  - Use Power shell commands Open Device Manager, find various devices and install appropriate driver software (audio, video, chipset, LAN, WLAN, printer and monitor). Use & practice WMIC console.
+- 4. Basic OS operations
+  - MOUSE OPERATIONS
+  - Utilities and Accessories
+  - Installation, and configuration of OS
+- 5. Experimenting with internal and external DOS Commands
+  - INTERNAL COMMANDS
+    - SET
+    - PATH
+    - DIR
+    - MD
+    - CD
+    - CD..
+    - BREAK
+  - EXTERNAL COMMANDS
+    - ATTRIB
+    - TREE
+    - CHKDSK
+    - APPEND
 - 6. Write a business letter to company’s higher authority for assigning project proposal using different types of formatting in MS word
   - Steps:
-  - ● Select blank document
-  - ● Save file with appropriate name
-  - ● Type letter
-  - ● Format subject of letter to highlight it
-  - ● Select entire text to make it aligned and justified
-  - ● Apply border to page
-  - ● Add bullets to your documents attached list
+    - Select blank document
+    - Save file with appropriate name
+    - Type letter
+    - Format subject of letter to highlight it
+    - Select entire text to make it aligned and justified
+    - Apply border to page
+    - Add bullets to your documents attached list
 - 7. Create a calendar in MS word and display specific holiday list of the same month
   - Steps:
-  - ● Open blank document
-  - ● Save file with appropriate name
-  - ● Go to insert tab > select table
-  - ● MS Word gives option to add pre-defined templates for calendars Go to quick tables > Select a template for calendars
-  - ● Calendar will appear on the screen
-  - ● Now add the specific holidays in the calendar, by typing the name of the off For e.g. 2nd October- Gandhi Jayanti (You can change the month and days as per your requirement.)
-  - ● Marked off cab be formatted with different color Home tab> Font group> Font color/Font highlight option
+    - Open blank document
+    - Save file with appropriate name
+    - Go to insert tab > select table
+    - MS Word gives option to add pre-defined templates for calendars Go to quick tables > Select a template for calendars
+    - Calendar will appear on the screen
+    - Now add the specific holidays in the calendar, by typing the name of the off For e.g. 2nd October- Gandhi Jayanti (You can change the month and days as per your requirement.)
+    - Marked off cab be formatted with different color Home tab> Font group> Font color/Font highlight option
 - 8. Create a Time table in MS Word
   - Steps:
-  - 1. click on the start button on your desktop> select MS Office > select MS Word > MS word will open, select blank document
-  - 2. Save your file with an appropriate name. Go to File menu > Save as> select the file name and location and click save.
-  - 3. Go to insert tab> Select tables
-  - 4. Select 7x7 Table
-  - 5. Fill in the required details such as timings, Break and subjects.
-  - 6. In the tables Merge the cells for showing ‘break’ Select the columns to be merged
-  - 7. Mark Labs period with Desired colorHome tab > Font group > desired color from font color option
-  - 8. Fill the break with different color Home tab > Font group > desired color from text highlight color option
-  - 9. Write course detail on top of the time table and add shade to the course details on the top Home tab> paragraph group > borders and shading> Shading
+    - 1. click on the start button on your desktop> select MS Office > select MS Word > MS word will open, select blank document
+    - 2. Save your file with an appropriate name. Go to File menu > Save as> select the file name and location and click save.
+    - 3. Go to insert tab> Select tables
+    - 4. Select 7x7 Table
+    - 5. Fill in the required details such as timings, Break and subjects.
+    - 6. In the tables Merge the cells for showing ‘break’ Select the columns to be merged
+    - 7. Mark Labs period with Desired colorHome tab > Font group > desired color from font color option
+    - 8. Fill the break with different color Home tab > Font group > desired color from text highlight color option
+    - 9. Write course detail on top of the time table and add shade to the course details on the top Home tab> paragraph group > borders and shading> Shading
 - 9. Create your personal CV using Different types of Bullet and Numbering
   - Steps:
-  - 1. Click on the start button on your desktop> select MS Office > select MS Word > MS word will open, select blank document
-  - 2. Save your file with an appropriate name. Go to File menu > Save as> select the file name and location and click save.
-  - 3. Go to Insert tab > Select page number option in header and footer group> select the position of page number to the bottom of the page and Alignment to Center > Click Ok.
-  - 4. Go to Insert tab > Select Table option > from insert table option, choose 2 columns and 1row.In the first column, enter your name. Go to home tab, font group> increase the font size, make it bold In the second column, type your personal details- Contact number and e mail ID. Go to home tab, font group> increase the font size, change the font style to italics and color to green for your mobile number and E mail ID.
-  - 5. Create another table to fill in the educational qualification, skills and career objective. Go to insert tab> select tables> choose 3 row and 1 column Define career objective in first column Educational qualification in 2nd column Skills in 3rd column
-  - 6. Go to home tab select different bullets and numberings for mentioned skills and subskills
-  - 7. Also apply bullets to the headings
-  - 8. Bold the heading ‘career objective’ and increase the font size
-  - 10. Select the heading ‘career objective’> go to home tab > select format painter by a double
-  - 11. Click> copy formatting to other heads- educational qualification and skills.
-  - 9. Within educational qualification table, insert another 4x4 table and fill your details of school and college percentage and year of passing.
-  - 10. select the table with name and contact details> go to home page> borders and shading>select green border with 3 weight.
+    - 1. Click on the start button on your desktop> select MS Office > select MS Word > MS word will open, select blank document
+    - 2. Save your file with an appropriate name. Go to File menu > Save as> select the file name and location and click save.
+    - 3. Go to Insert tab > Select page number option in header and footer group> select the position of page number to the bottom of the page and Alignment to Center > Click Ok.
+    - 4. Go to Insert tab > Select Table option > from insert table option, choose 2 columns and 1row.In the first column, enter your name. Go to home tab, font group> increase the font size, make it bold In the second column, type your personal details- Contact number and e mail ID. Go to home tab, font group> increase the font size, change the font style to italics and color to green for your mobile number and E mail ID.
+    - 5. Create another table to fill in the educational qualification, skills and career objective. Go to insert tab> select tables> choose 3 row and 1 column Define career objective in first column Educational qualification in 2nd column Skills in 3rd column
+    - 6. Go to home tab select different bullets and numberings for mentioned skills and subskills
+    - 7. Also apply bullets to the headings
+    - 8. Bold the heading ‘career objective’ and increase the font size
+    - 10. Select the heading ‘career objective’> go to home tab > select format painter by a double
+    - 11. Click> copy formatting to other heads- educational qualification and skills.
+    - 9. Within educational qualification table, insert another 4x4 table and fill your details of school and college percentage and year of passing.
+    - 10. select the table with name and contact details> go to home page> borders and shading>select green border with 3 weight.
 - 11. Create a word Doc using Smart -Art Steps
   - 1. click on the start button on your desktop> select MS Office > select MS Word > MSword will open, select blank document
   - 2. Save your file with an appropriate name. Go to File menu > Save as> select the filename and location and click save.
@@ -498,14 +681,14 @@ term: sem-1
   - 9. Add page border Go to borders and shading tab in paragraph group of home tab > select page border, add weight to it to increase the width
 - 13. Create a word document and encrypted the document Microsoft Word 2007 includes a feature that allows you to password-protect documents from changing content. You encrypt a document by setting a password that another user will not be able to open it.
   - Steps:
-  - 1. click on the start button on your desktop> select MS Office > select MS Word > MS word will open, select blank document
-  - 2. Save your file with an appropriate name. Go to File menu > Save as> select the file name and location and click save.
-  - 3. Click the Office button and move the cursor over the Prepare option.
-  - 4. Click Encrypt Document in the menu that appears.5.
-  - 5. In the pop-up window, type the password to encrypt the document, and click OK. A new message box will appear, asking you to retype the password. Re-enter and click OK. You have successfully encrypted your document.
-  - 6. Try to include at least one number and one non-alphanumeric character in your password to make it harder to crack.
-  - 7. Encrypted document can contain any information as per the user.
-  - 8. Note: For versions of MS word that do not have prepare option, follow the following: Start button > Save as> to the left of save button, Tool option appears. Select it. Then select General options > Encryption option asks for password > Enter the password
+    - 1. click on the start button on your desktop> select MS Office > select MS Word > MS word will open, select blank document
+    - 2. Save your file with an appropriate name. Go to File menu > Save as> select the file name and location and click save.
+    - 3. Click the Office button and move the cursor over the Prepare option.
+    - 4. Click Encrypt Document in the menu that appears.5.
+    - 5. In the pop-up window, type the password to encrypt the document, and click OK. A new message box will appear, asking you to retype the password. Re-enter and click OK. You have successfully encrypted your document.
+    - 6. Try to include at least one number and one non-alphanumeric character in your password to make it harder to crack.
+    - 7. Encrypted document can contain any information as per the user.
+    - 8. Note: For versions of MS word that do not have prepare option, follow the following: Start button > Save as> to the left of save button, Tool option appears. Select it. Then select General options > Encryption option asks for password > Enter the password
 - 14. Mail Merge using MS Word Steps
   - 1. click on the start button on your desktop> select MS Office > select MS Word > MS word will open, select blank document
   - 2. Save your file with an appropriate name. Go to File menu > Save as> select the file name and location and click save.
@@ -535,43 +718,43 @@ term: sem-1
   - 12. Insert Chart Go to insert menu> chart> bar chart> select the desired design of chart In excel sheet that will open with chart, edit the data as per your presentation
   - 13. Add animations to your slides Animation tab> Animation group> select the animation style
 - 16. Create power point presentation with including Animation and types of Graph plots.
-- Steps:
-- 1. Click the Start button.
-- 2. Click All Programs option from the menu.
-- 3. Search for Microsoft Office option
-- 4. Search for Microsoft PowerPoint within Microsoft office
-- 5. Click the option, MS PPT will open
-- 6. Click blank presentation
-- 7. Selecting a Theme for Your Presentation
-- 8. On the Design tab, in the Themes group, click the document theme that you want, or click more to see all available document themes.
-- 9. Choosing a Layout for New Slide on the Home tab, in the Slides group, click Layout.
-- 10. In the slide, as per the layout selected, write title of the slide in title placeholder
-- 11. Write the content of your presentation in the content placeholder
-- 12. Insert related pictures from the insert menu >Pictures
-- 13. Insert Chart Go to insert menu> chart> bar chart> select the desired design of chart in excel sheet that will open with chart, edit the data as per your presentation
-- 14. Add animations to your slides Animation tab> Animation group> select the animation style. You can apply animation to text as well as pictures
-- 15. Click ‘all at once or one by one’ to animate list of text
-- 16. Click ‘animation pane’ in animation tab to see all the animations applied to text and slides.
+  - Steps:
+    - 1. Click the Start button.
+    - 2. Click All Programs option from the menu.
+    - 3. Search for Microsoft Office option
+    - 4. Search for Microsoft PowerPoint within Microsoft office
+    - 5. Click the option, MS PPT will open
+    - 6. Click blank presentation
+    - 7. Selecting a Theme for Your Presentation
+    - 8. On the Design tab, in the Themes group, click the document theme that you want, or click more to see all available document themes.
+    - 9. Choosing a Layout for New Slide on the Home tab, in the Slides group, click Layout.
+    - 10. In the slide, as per the layout selected, write title of the slide in title placeholder
+    - 11. Write the content of your presentation in the content placeholder
+    - 12. Insert related pictures from the insert menu >Pictures
+    - 13. Insert Chart Go to insert menu> chart> bar chart> select the desired design of chart in excel sheet that will open with chart, edit the data as per your presentation
+    - 14. Add animations to your slides Animation tab> Animation group> select the animation style. You can apply animation to text as well as pictures
+    - 15. Click ‘all at once or one by one’ to animate list of text
+    - 16. Click ‘animation pane’ in animation tab to see all the animations applied to text and slides.
 - 17. Create an electronic spread sheet which shows the attendance, Assignment and sessional marks of Students. Use formula to calculate avg. assignment marks, Avg Sessional marks and total marks
-- Steps:
-- 1. Go to start button> MS office > MS excel > Blank sheet
-- 2. Start typing the data heading- student’s name, marks, roll no., attendance, sessional and assignment marks in different columns
-- 3. In a column, add heading ‘average marks’ and ‘total marks’
-- 4. Now under the heading average, use formula: '=' average (select the range of cells containing marks of the students {attendance, sessional and assignment marks student wise})
-- 5. Now under the heading total marks, select all marks, student wise and use sum formula to add all the marks {= sum (cell range)}
-- 6. We have obtained the average and total marks of the students
+  - Steps:
+    - 1. Go to start button> MS office > MS excel > Blank sheet
+    - 2. Start typing the data heading- student’s name, marks, roll no., attendance, sessional and assignment marks in different columns
+    - 3. In a column, add heading ‘average marks’ and ‘total marks’
+    - 4. Now under the heading average, use formula: '=' average (select the range of cells containing marks of the students {attendance, sessional and assignment marks student wise})
+    - 5. Now under the heading total marks, select all marks, student wise and use sum formula to add all the marks {= sum (cell range)}
+    - 6. We have obtained the average and total marks of the students
 - 18. Create an electronic spread sheet which shows the attendance, Assignment and sessional marks of Students. Use formula to calculate avg. assignment marks, Avg Sessional marks and total marks. Display the percentage in column and pie chart
-- Steps:
-- 1. Go to start button> MS office > MS excel > Blank sheet
-- 2. Start typing the data heading- student’s name, marks, roll no., attendance, sessional and assignment marks in different columns
-- 3. In a column, add heading ‘average marks’ and ‘total marks’
-  - 4. Now under the heading average, use formula: '=' average (select the range of cells containing marks of the students {attendance, sessional and assignment marks student wise})
-  - 5. Now under the heading total marks, select all marks, student wise and use sum formula to add all the marks {= sum (cell range)}
-  - 6. We have obtained the average and total marks of the students.
-  - 7. Now add another column ‘Percentage’ and ‘Total marks (15)’
-  - 8. In percentage column, to calculate percentage, type = (select marks obtained cell) /(Select total marks 15 cell)
-  - 9. Select the data> go to insert> Charts> Select the suitable type of chart- pie and column chart to represent the percentage.
-  - 10. Chart will appear. Now right click and select ‘select data’ option to choose percentage and student’s name option specifically by selecting columns with relevant data (Name of the student and percentage)
+  - Steps:
+    - 1. Go to start button> MS office > MS excel > Blank sheet
+    - 2. Start typing the data heading- student’s name, marks, roll no., attendance, sessional and assignment marks in different columns
+    - 3. In a column, add heading ‘average marks’ and ‘total marks’
+    - 4. Now under the heading average, use formula: '=' average (select the range of cells containing marks of the students {attendance, sessional and assignment marks student wise})
+    - 5. Now under the heading total marks, select all marks, student wise and use sum formula to add all the marks {= sum (cell range)}
+    - 6. We have obtained the average and total marks of the students.
+    - 7. Now add another column ‘Percentage’ and ‘Total marks (15)’
+    - 8. In percentage column, to calculate percentage, type = (select marks obtained cell) /(Select total marks 15 cell)
+    - 9. Select the data> go to insert> Charts> Select the suitable type of chart- pie and column chart to represent the percentage.
+    - 10. Chart will appear. Now right click and select ‘select data’ option to choose percentage and student’s name option specifically by selecting columns with relevant data (Name of the student and percentage)
 
 ### E-Resources
 - Introduction to computer science-https://archive.nptel.ac.in/courses/106/101/106101238/
@@ -669,11 +852,15 @@ term: sem-1
 
 ## Sports
 
-- The sports component of this course focuses on enhancing physical fitness, coordination, and teamwork through a variety of structured games and activities. Participants will engage in individual and team sports such as athletics, badminton, volleyball, and basketball, aimed at building endurance, agility, and strategic thinking. Emphasis will be placed on sportsmanship, discipline, and the development of motor skills, while also promoting an active and healthy lifestyle through regular participation and practice.
+- The sports component of this course focuses on enhancing physical fitness, coordination, and teamwork through a variety of structured games and activities.
+- Participants will engage in individual and team sports such as athletics, badminton, volleyball, and basketball, aimed at building endurance, agility, and strategic thinking.
+- Emphasis will be placed on sportsmanship, discipline, and the development of motor skills, while also promoting an active and healthy lifestyle through regular participation and practice.
 
 ## Yoga
 
-- The yoga component introduces learners to the fundamentals of asanas (postures), pranayama (breathing techniques), and relaxation practices that support both physical and mental well-being. Sessions will cover basic standing, sitting, and supine postures to improve flexibility, balance, and core strength, alongside breathing exercises for stress relief and mental clarity. The course will encourage mindful movement, body awareness, and the integration of short yoga routines into daily life for long-term health benefits.
+- The yoga component introduces learners to the fundamentals of asanas (postures), pranayama (breathing techniques), and relaxation practices that support both physical and mental well-being.
+- Sessions will cover basic standing, sitting, and supine postures to improve flexibility, balance, and core strength, alongside breathing exercises for stress relief and mental clarity.
+- The course will encourage mindful movement, body awareness, and the integration of short yoga routines into daily life for long-term health benefits.
 
 ---
 
@@ -682,7 +869,10 @@ term: sem-1
 
 ## Syllabus & Activities:
 
-- The course will include orientation sessions on social issues such as sanitation, environmental conservation, digital literacy, rural development, and health awareness. Students will engage in fieldwork with NGOs, local self-government bodies, or campus-based community projects. Activities may involve cleanliness drives, tree plantation, basic technology workshops for the underprivileged, assisting in disaster relief preparedness, or creating low-cost solutions for local problems. The program will conclude with a reflective report and presentation, where students analyze their contribution, challenges faced, and lessons learned for future community-oriented work.
+- The course will include orientation sessions on social issues such as sanitation, environmental conservation, digital literacy, rural development, and health awareness.
+- Students will engage in fieldwork with NGOs, local self-government bodies, or campus-based community projects.
+- Activities may involve cleanliness drives, tree plantation, basic technology workshops for the underprivileged, assisting in disaster relief preparedness, or creating low-cost solutions for local problems.
+- The program will conclude with a reflective report and presentation, where students analyze their contribution, challenges faced, and lessons learned for future community-oriented work.
 
 ---
 
@@ -693,7 +883,26 @@ term: sem-1
 
 ## UNIT – I
 
-- a) Fundamental Concepts of Thermodynamics:System, Control Volume, Surrounding, Boundaries, Universe, Macroscopic and Microscopic viewpoints, Concept of Continuum, Thermodynamic Equilibrium, State, Property, Process Work and heat (sign convention), Different types of Work involved in various quasi static process . Work as a path function. Heat transfer, Sensible Heat, Latent heat, Heat as a path function. Zeroth law of thermodynamics. Concept of Temperature and its measurement, Temperature scales.
+- a) Fundamental Concepts of Thermodynamics
+  - System
+  - Control Volume
+  - Surrounding
+  - Boundaries
+  - Universe
+  - Macroscopic and Microscopic viewpoints
+  - Concept of Continuum
+  - Thermodynamic Equilibrium
+  - State
+  - Property
+  - Process Work and heat (sign convention)
+  - Different types of Work involved in various quasi static process . Work as a path function.
+  - Heat transfer
+  - Sensible Heat
+  - Latent heat
+  - Heat as a path function.
+  - Zeroth law of thermodynamics.
+  - Concept of Temperature and its measurement
+  - Temperature scales.
 - (b) First Law of Thermodynamics
   - Joules experiment
   - Internal energy as a point function / property of system
@@ -725,30 +934,33 @@ term: sem-1
 - Introduction to Electric Vehicle
   - History of Electric Vehicles
   - Components of Electric Vehicle
-  - EV classification and their electrification levels. EV
-- Terminology. Social and environmental importance of hybrid and electric vehicles.
-- Impact of modern drive- trains on energy supplies. Hybrid Electric Drive-trains
+  - EV classification and their electrification levels.
+  - EV Terminology.
+  - Social and environmental importance of hybrid and electric vehicles.
+  - Impact of modern drive- trains on energy supplies.
+- Hybrid Electric Drive-trains
   - Basic concept of hybrid traction
-  - introduction to various hybrid
-  - Drive-train topologies
+  - introduction to various hybrid Drive-train topologies
   - power flow control in hybrid drive-train topologies.(12 Hrs)
 
 ## UNIT – IV
 
 - Metrology
   - Standards of measurement
-  - Limits
-  - fits and tolerances
+  - Limits, fits and tolerances
   - linear and angular measurement devices and systems
   - limit gauges
-  - gauge blocks. Measurement of forms like straightness
-  - flatness
-  - roundness & circularity.Surface texture measurement - optical projectors
-  - tool makers
-  - microscope
-  - autocollimators
-  - comparators
-  - interferometry
+  - gauge blocks.
+  - Measurement of forms like
+    - straightness
+    - flatness
+    - roundness & circularity.
+  - Surface texture measurement
+    - optical projectors
+    - tool makers, microscope
+    - autocollimators
+    - comparators
+    - interferometry
   - Coordinate measuring machine (CMM).(12 Hrs)
 
 ## UNIT – V
