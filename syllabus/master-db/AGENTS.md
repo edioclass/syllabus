@@ -8,6 +8,8 @@ Whenever the user attaches, uploads, drops, or references one or more syllabus P
 
 ### Batch uploads
 
+- For PDFs supplied through `incoming-pdfs/`, reconcile sources with [pdf-import-log.md](pdf-import-log.md) at the start and end of each batch. Use SHA-256 to identify the same file even if it has been renamed. Check the Markdown outputs and master index before marking a source Imported. Record new revisions and unresolved sources separately.
+
 - Accept a batch of semester PDFs for one course in a single message (for example, eight PDFs for Semesters 1–8). Inventory every supplied PDF and identify the institution, course, and term from its contents before assigning output paths. Use filenames as clues and verify them against the document. Attachment order does not determine semester order.
 - Process each source separately and group verified content by destination path. Keep separate courses separate, split PDFs that explicitly cover multiple terms, and preserve branch or elective variants within their applicable term. Use corroborating PDFs from the same batch to resolve shared metadata when the match is clear.
 - If multiple sources target the same path, deduplicate identical material and combine complementary material. If sources disagree on the same subject or a proposed write conflicts with an existing syllabus, preserve the existing file and report the conflict unless the user has specified which version to use. Do not silently overwrite one source with another.
