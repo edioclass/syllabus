@@ -30,3 +30,13 @@
 | india | universities | state | Chhattisgarh | smkv | Shaheed Mahendra Karma Vishwavidyalaya | aec-02-english-language | English Language | English | sem-3 | Semester 3 | india/universities/state/smkv/aec-02-english-language/sem-3.md |
 | india | universities | state | Chhattisgarh | smkv | Shaheed Mahendra Karma Vishwavidyalaya | aec-03-hindi-language-1 | हिन्दी भाषा-1 | Hindi | sem-1 | Semester 1 | india/universities/state/smkv/aec-03-hindi-language-1/sem-1.md |
 | india | universities | state | Chhattisgarh | smkv | Shaheed Mahendra Karma Vishwavidyalaya | aec-04-communicative-english-and-soft-skills | Communicative English and Soft Skills | English | sem-4 | Semester 4 | india/universities/state/smkv/aec-04-communicative-english-and-soft-skills/sem-4.md |
+| india | schools | central | National | cbse | Central Board of Secondary Education | class-1 | Class 1 | General | syllabus | Partial NCERT Coverage | india/schools/central/cbse/class-1/syllabus.md |
+| india | schools | central | National | cbse | Central Board of Secondary Education | class-2 | Class 2 | General | syllabus | Partial NCERT Coverage | india/schools/central/cbse/class-2/syllabus.md |
+| india | schools | central | National | cbse | Central Board of Secondary Education | class-3 | Class 3 | General | syllabus | CT & AI Only | india/schools/central/cbse/class-3/syllabus.md |
+| india | schools | central | National | cbse | Central Board of Secondary Education | class-4 | Class 4 | General | syllabus | CT & AI Only | india/schools/central/cbse/class-4/syllabus.md |
+| india | schools | central | National | cbse | Central Board of Secondary Education | class-5 | Class 5 | General | syllabus | CT & AI Only | india/schools/central/cbse/class-5/syllabus.md |
+| india | schools | central | National | cbse | Central Board of Secondary Education | class-6 | Class 6 | General | syllabus | CT & AI Only | india/schools/central/cbse/class-6/syllabus.md |
+| india | schools | central | National | cbse | Central Board of Secondary Education | class-7 | Class 7 | General | syllabus | CT & AI Only | india/schools/central/cbse/class-7/syllabus.md |
+| india | schools | central | National | cbse | Central Board of Secondary Education | class-8 | Class 8 | General | syllabus | CT & AI Only | india/schools/central/cbse/class-8/syllabus.md |
+| india | schools | central | National | cbse | Central Board of Secondary Education | class-9 | Class 9 | General | syllabus | Partial Syllabus | india/schools/central/cbse/class-9/syllabus.md |
+| india | schools | central | National | cbse | Central Board of Secondary Education | class-10 | Class 10 | General | syllabus | Partial Syllabus | india/schools/central/cbse/class-10/syllabus.md |
