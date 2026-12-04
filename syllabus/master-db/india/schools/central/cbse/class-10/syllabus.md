@@ -7,7 +7,7 @@ course_id: class-10
 term: syllabus
 ---
 
-<!-- Coverage: CBSE 2026-27 Science theory and practicals, and selected Social Science content details. Other subject content is pending. -->
+<!-- Coverage: CBSE 2026-27 Mathematics (Standard and Basic), Science theory and practicals, and selected Social Science content details. Other subject content is pending. -->
 
 # [086] Science
 > Type: THEORY
@@ -189,5 +189,201 @@ term: syllabus
 
 - Official Class X Social Science syllabus: https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf
 - CBSE Class X curriculum and subject PDFs: https://cbseacademic.nic.in/curriculum_2027.html
+
+---
+
+# [041] Mathematics Standard
+> Type: THEORY
+
+## Unit I: Number Systems
+
+- Real numbers
+  - Fundamental Theorem of Arithmetic, with motivating examples
+  - Proofs that √2, √3 and √5 are irrational
+
+## Unit II: Algebra
+
+- Polynomials
+  - Zeros of a polynomial
+  - Relationship between the zeros and coefficients of a quadratic polynomial
+- Pair of linear equations in two variables
+  - Graphical solution and consistency
+  - Algebraic conditions for the number of solutions
+  - Solution by substitution and elimination
+  - Simple situational problems
+- Quadratic equations
+  - Standard form ax² + bx + c = 0, with a ≠ 0
+  - Real roots by factorisation and the quadratic formula
+  - Relationship between the discriminant and the nature of the roots
+  - Problems drawn from everyday situations
+- Arithmetic progressions
+  - Reasons for studying arithmetic progressions
+  - Derivation of the nth term
+  - Derivation of the sum of the first n terms
+  - Applications to everyday problems
+
+## Unit III: Coordinate Geometry
+
+- Review of coordinate geometry
+- Distance formula
+- Section formula for internal division
+
+## Unit IV: Geometry
+
+- Triangles
+  - Definition, examples and counterexamples of similar triangles
+  - Proof that a parallel to one side of a triangle divides the other two sides proportionally
+  - Converse of the proportionality theorem, stated without proof
+  - Similarity from equal corresponding angles, stated without proof
+  - Similarity from proportional corresponding sides, stated without proof
+  - Similarity from an equal included angle and proportional adjacent sides, stated without proof
+- Circles
+  - Tangent and point of contact
+  - Proof that the tangent is perpendicular to the radius at the point of contact
+  - Proof that the two tangents from an external point have equal lengths
+
+## Unit V: Trigonometry
+
+- Introduction to trigonometry
+  - Ratios for acute angles in a right triangle and why they are well defined
+  - Ratios defined at 0° and 90°
+  - Values of ratios at 30°, 45° and 60°
+  - Relationships between ratios
+- Trigonometric identities
+  - Proof and applications of sin² A + cos² A = 1
+  - Simple identities
+- Heights and distances
+  - Angles of elevation and depression
+  - Simple problems using at most two right triangles and angles of 30°, 45° or 60°
+
+## Unit VI: Mensuration
+
+- Areas related to circles
+  - Areas of sectors and segments
+  - Area and perimeter or circumference problems
+  - Segment area problems restricted to central angles of 60°, 90° and 120°
+- Surface areas and volumes
+  - Combinations of two solids drawn from cubes, cuboids, spheres, hemispheres, right circular cylinders and right circular cones
+
+## Unit VII: Statistics and Probability
+
+- Statistics
+  - Mean, median and mode of grouped data, excluding bimodal cases
+  - Direct, assumed mean and step deviation methods for the grouped mean
+- Probability
+  - Classical definition of probability
+  - Simple problems involving the probability of an event
+
+### Textbooks
+
+- Mathematics textbook for Class X (NCERT)
+
+### Reference Books
+
+- Guidelines for Mathematics Laboratory in Schools, Class X (CBSE)
+- Laboratory Manual for Secondary Mathematics (NCERT)
+- Mathematics Exemplar Problems for Class X (NCERT)
+
+### E-Resources
+
+- Official Class X Mathematics syllabus: https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf
+
+---
+
+# [241] Mathematics Basic
+> Type: THEORY
+
+## Unit I: Number Systems
+
+- Real numbers
+  - Fundamental Theorem of Arithmetic, with motivating examples
+  - Proofs that √2, √3 and √5 are irrational
+
+## Unit II: Algebra
+
+- Polynomials
+  - Zeros of a polynomial
+  - Relationship between the zeros and coefficients of a quadratic polynomial
+- Pair of linear equations in two variables
+  - Graphical solution and consistency
+  - Algebraic conditions for the number of solutions
+  - Solution by substitution and elimination
+  - Simple situational problems
+- Quadratic equations
+  - Standard form ax² + bx + c = 0, with a ≠ 0
+  - Real roots by factorisation and the quadratic formula
+  - Relationship between the discriminant and the nature of the roots
+  - Problems drawn from everyday situations
+- Arithmetic progressions
+  - Reasons for studying arithmetic progressions
+  - Derivation of the nth term
+  - Derivation of the sum of the first n terms
+  - Applications to everyday problems
+
+## Unit III: Coordinate Geometry
+
+- Review of coordinate geometry
+- Distance formula
+- Section formula for internal division
+
+## Unit IV: Geometry
+
+- Triangles
+  - Definition, examples and counterexamples of similar triangles
+  - Proof that a parallel to one side of a triangle divides the other two sides proportionally
+  - Converse of the proportionality theorem, stated without proof
+  - Similarity from equal corresponding angles, stated without proof
+  - Similarity from proportional corresponding sides, stated without proof
+  - Similarity from an equal included angle and proportional adjacent sides, stated without proof
+- Circles
+  - Tangent and point of contact
+  - Proof that the tangent is perpendicular to the radius at the point of contact
+  - Proof that the two tangents from an external point have equal lengths
+
+## Unit V: Trigonometry
+
+- Introduction to trigonometry
+  - Ratios for acute angles in a right triangle and why they are well defined
+  - Ratios defined at 0° and 90°
+  - Values of ratios at 30°, 45° and 60°
+  - Relationships between ratios
+- Trigonometric identities
+  - Proof and applications of sin² A + cos² A = 1
+  - Simple identities
+- Heights and distances
+  - Angles of elevation and depression
+  - Simple problems using at most two right triangles and angles of 30°, 45° or 60°
+
+## Unit VI: Mensuration
+
+- Areas related to circles
+  - Areas of sectors and segments
+  - Area and perimeter or circumference problems
+  - Segment area problems restricted to central angles of 60°, 90° and 120°
+- Surface areas and volumes
+  - Combinations of two solids drawn from cubes, cuboids, spheres, hemispheres, right circular cylinders and right circular cones
+
+## Unit VII: Statistics and Probability
+
+- Statistics
+  - Mean, median and mode of grouped data, excluding bimodal cases
+  - Direct, assumed mean and step deviation methods for the grouped mean
+- Probability
+  - Classical definition of probability
+  - Simple problems involving the probability of an event
+
+### Textbooks
+
+- Mathematics textbook for Class X (NCERT)
+
+### Reference Books
+
+- Guidelines for Mathematics Laboratory in Schools, Class X (CBSE)
+- Laboratory Manual for Secondary Mathematics (NCERT)
+- Mathematics Exemplar Problems for Class X (NCERT)
+
+### E-Resources
+
+- Official Class X Mathematics syllabus: https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf
 
 ---

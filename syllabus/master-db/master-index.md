@@ -40,3 +40,5 @@
 | india | schools | central | National | cbse | Central Board of Secondary Education | class-8 | Class 8 | General | syllabus | CT & AI Only | india/schools/central/cbse/class-8/syllabus.md |
 | india | schools | central | National | cbse | Central Board of Secondary Education | class-9 | Class 9 | General | syllabus | Partial Syllabus | india/schools/central/cbse/class-9/syllabus.md |
 | india | schools | central | National | cbse | Central Board of Secondary Education | class-10 | Class 10 | General | syllabus | Partial Syllabus | india/schools/central/cbse/class-10/syllabus.md |
+| india | schools | central | National | cbse | Central Board of Secondary Education | class-11 | Class 11 | General | syllabus | Partial Syllabus | india/schools/central/cbse/class-11/syllabus.md |
+| india | schools | central | National | cbse | Central Board of Secondary Education | class-12 | Class 12 | General | syllabus | Partial Syllabus | india/schools/central/cbse/class-12/syllabus.md |
