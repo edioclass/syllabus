@@ -99,6 +99,10 @@
 | india | schools | central | National | cbse | Central Board of Secondary Education | class-10 | Class 10 | General | syllabus | Partial Syllabus | india/schools/central/cbse/class-10/syllabus.md |
 | india | schools | central | National | cbse | Central Board of Secondary Education | class-11 | Class 11 | General | syllabus | Partial Syllabus | india/schools/central/cbse/class-11/syllabus.md |
 | india | schools | central | National | cbse | Central Board of Secondary Education | class-12 | Class 12 | General | syllabus | Partial Syllabus | india/schools/central/cbse/class-12/syllabus.md |
+| india | schools | state | Chhattisgarh | cgbse | Chhattisgarh Board of Secondary Education | class-9 | Class 9 | General | 2026-27 | Academic Session 2026–27 (Hindi) | india/schools/state/cgbse/class-9/2026-27-hi.md |
+| india | schools | state | Chhattisgarh | cgbse | Chhattisgarh Board of Secondary Education | class-9 | Class 9 | General | 2026-27 | Academic Session 2026–27 (English) | india/schools/state/cgbse/class-9/2026-27-en.md |
+| india | schools | state | Chhattisgarh | cgbse | Chhattisgarh Board of Secondary Education | class-10 | Class 10 | General | 2026-27 | Academic Session 2026–27 (Hindi) | india/schools/state/cgbse/class-10/2026-27-hi.md |
+| india | schools | state | Chhattisgarh | cgbse | Chhattisgarh Board of Secondary Education | class-10 | Class 10 | General | 2026-27 | Academic Session 2026–27 (English) | india/schools/state/cgbse/class-10/2026-27-en.md |
 | india | schools | state | Chhattisgarh | cgbse | Chhattisgarh Board of Secondary Education | class-12 | Class 12 | Science | 2026-27 | Academic Session 2026–27 | india/schools/state/cgbse/class-12/2026-27.md |
 | india | universities | state | Chhattisgarh | smkv | Shaheed Mahendra Karma Vishwavidyalaya | mca | Master of Computer Application | Computer Science | sem-3 | Semester 3 | india/universities/state/smkv/mca/sem-3.md |
 | india | universities | state | Chhattisgarh | smkv | Shaheed Mahendra Karma Vishwavidyalaya | mca | Master of Computer Application | Computer Science | sem-4 | Semester 4 | india/universities/state/smkv/mca/sem-4.md |
